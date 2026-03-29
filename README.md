@@ -3,11 +3,11 @@ Basit bir arıza raporlama ve takip uygulaması.
 
 ## Program Çıktısı
 ### Genel Görüntü
-![alt text](images\image.png)
+![alt text](images/image.png)
 ### Ticket Detay
-![alt text](images\image-1.png)
+![alt text](images/image-1.png)
 ### Yeni Ticket Oluşturma
-![alt text](images\image-2.png)
+![alt text](images/image-2.png)
 
 ## Çalıştırma
 sırası ile backend ve forntend altındaki adımlar takip edilmelidir.
